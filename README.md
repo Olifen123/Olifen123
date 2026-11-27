@@ -34,5 +34,5 @@ Explore my repositories and development projects:
 
 ---
 
-🚀 Always Learning, Always Building!
+
 ## 🚀 Always Learning, Always Building!
