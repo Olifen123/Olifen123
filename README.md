@@ -1,17 +1,38 @@
+# 👋 Hi, I'm Olifen123!
 
+### 💻 Full-Stack Web Developer
 
-<!--
-**Olifen123/Olifen123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full-Stack Developer passionate about building modern, responsive, and scalable web applications.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Focused on Full-Stack Web Development
+- 🎨 Frontend: HTML, CSS, JavaScript
+- ⚙️ Backend: Node.js, Express.js
+- 🗄️ Database: PostgreSQL
+- 🔨 Building practical web applications
+- 🌱 Continuously learning and improving my skills
+- 🎯 Goal: Becoming an expert Full-Stack Developer
+
+## 🛠️ Technologies & Tools
+
+| Frontend | Backend | Database |
+|---|---|---|
+| HTML5 | Node.js | PostgreSQL |
+| CSS3 | Express.js | SQL |
+| JavaScript | REST APIs | |
+
+## 📂 My Projects
+
+Explore my repositories and development projects:
+
+[View My GitHub Repositories](https://github.com/Olifen123?tab=repositories)
+
+## 📫 Connect With Me
+
+- GitHub: [@Olifen123](https://github.com/Olifen123)
+
+---
+
+🚀 Always Learning, Always Building!
 ## 🚀 Always Learning, Always Building!
